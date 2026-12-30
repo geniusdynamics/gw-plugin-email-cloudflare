@@ -1,4 +1,4 @@
-import type { IncomingMailAdapter } from "@mailflare/plugin-sdk/mail";
+import type { IncomingMailAdapter } from "@genius/workspace-plugin-sdk/mail";
 
 /** Wraps the live `ForwardableEmailMessage` of the Worker's `email` export, the only place reject and forward exist. */
 export function adaptCloudflareMessage(input: unknown): IncomingMailAdapter {

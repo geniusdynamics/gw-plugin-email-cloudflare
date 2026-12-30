@@ -1,4 +1,4 @@
-import { defineMailConnector } from "@mailflare/plugin-sdk/mail";
+import { defineMailConnector } from "@genius/workspace-plugin-sdk/mail";
 import { adaptCloudflareMessage } from "./inbound";
 import { sendWithCloudflare, type CloudflareSendConfig } from "./send";
 

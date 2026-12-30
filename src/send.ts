@@ -1,4 +1,4 @@
-import type { OutboundProviderMessage } from "@mailflare/plugin-sdk/mail";
+import type { OutboundProviderMessage } from "@genius/workspace-plugin-sdk/mail";
 
 /** The `EMAIL` binding of the Worker (Cloudflare Email Sending), or the self-hosted runtime's stand-in for it. */
 export type CloudflareSendConfig = { email: { send(message: Record<string, unknown>): Promise<{ messageId: string }> } };
